@@ -1,0 +1,191 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 100px;
+    background-color: rgba(195, 172, 255, 0.8);
+    position: sticky;
+    top: 0;
+}
+.txt-center{
+    text-align: center;
+}
+.txt-none{
+    text-decoration: none;
+    color: black;
+}
+
+.bold{
+    font-weight: bold;
+}
+.gap30{ 
+    gap: 30px; 
+}
+
+/* BOUTON NAV */
+
+.btn-nav a{
+    margin-left: 20px;
+    text-decoration: none;
+    color: #333;
+}
+.btn-inscri{
+    text-decoration: none ;
+    border: 2px solid #FD8D5D;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+/* BODY */
+
+body{
+    background-color: rgb(202, 207, 255);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* CONTAINER */
+
+.container1200{
+    max-width: 1200px;
+    margin: 50px auto;
+    border-radius: 20px;
+}
+
+/* FLEX */
+.flex{
+    display: flex;
+    flex-wrap: wrap;
+}
+.column{
+    flex-direction: column;
+}
+
+.space-between{
+    justify-content: space-between;
+}
+
+.align-center{
+    align-items: center;
+}
+
+/* WIDTH */
+
+.w100{
+    width: 100%;
+}
+
+.w35{
+    width: 35%;
+}
+
+.w30{
+    width: 30%;
+}
+
+/* GAP */
+
+.gap20{
+    gap: 20px;
+}
+.gap8{
+    gap: 8px;
+}
+.gap5{
+    gap: 5px;
+}
+
+.gap30{
+    gap: 30px;
+}
+
+/* PADDING */
+
+.pad-30{
+    padding: 30px;
+}
+
+/* COLORS */
+
+.bg-white{
+    background-color: white;
+}
+
+.clr-dark{
+    color: #1f1f1f;
+}
+
+.clr-grey{
+    color: #5f5f5f;
+}
+
+.clr-orange{
+    color: #FD8D5D;
+}
+
+/* TEXT */
+
+.bold{
+    font-weight: bold;
+}
+
+.line{
+    line-height: 1.7;
+}
+
+/* MARGIN */
+
+.mgb15{
+    margin-bottom: 15px;
+}
+.mgb20{
+    margin-bottom:20px;
+}
+.ml20{
+    margin-left: 12px;
+}
+.mgb80{
+    margin-bottom: 80px;
+}
+.ml35{
+    margin-left: 35px;
+}
+/* RADIUS */
+
+.radius{
+    border-radius: 20px;
+}
+
+.border-radius15{
+    border-radius: 15px;
+}
+
+/* IMAGES */
+
+img{
+    display: block;
+    object-fit: cover;
+    width: 100%;
+}
+
+.main-img{
+    height: 320px;
+    
+}
+.sec-img{
+    width: 32%;
+    height: 90px;
+    object-fit: cover;
+}
+
+/* TITRES */
+
+h3{
+    font-size: 28px;
+}
+
